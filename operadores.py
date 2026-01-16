@@ -1,0 +1,9 @@
+# print (10 + 5)
+# print (20 - 3)
+# print (5 * 2)
+# print (100 / 10)
+
+print(10 != 10)
+print(11 > 10)
+print(11 < 12)
+print(12 >= 12)
